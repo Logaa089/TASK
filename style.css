@@ -1,0 +1,280 @@
+.sheet{
+   display: flex;
+    justify-content: space-between;
+    background-color: rgb(220, 240, 238);
+   
+ }
+
+
+ 
+ .navbar{
+    padding: 20px;margin-right:50px;
+ }
+ .navbar a{
+    margin-right:80px;color: rgba(12,74,12);font-size: 22px;
+    text-decoration: none;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+ }
+ .cat{margin-left:40px;color: rgb(12, 74, 12);
+padding:20px;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+*{
+    margin: 0;
+    padding: 0;
+}
+.one{
+   margin-right: 100px;
+   padding:20px;
+}
+.one button{
+   padding-right:30px;padding-left:30px;padding-top:10px;padding-bottom:10px;font-size: medium;background-color: rgb(12, 74, 12);color: antiquewhite;border-radius:10px;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+img{margin-right: 100px;
+   width:100%;height: 600px;border-radius: 10px;
+}
+
+.deer{position:absolute;font-size: xx-large;margin-left:50px;
+top:200px;color: rgb(12, 74, 12);font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+.deer button{
+   padding-right:30px;
+   padding-left:30px;
+   padding-top:10px;
+   padding-bottom:10px;
+   font-size: medium;
+   border-radius:10px;
+   background-color: rgba(12, 74, 12);
+   border:0px;
+   color: antiquewhite;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   position: absolute;top:200px;
+}
+body{
+   overflow-x: hidden;
+}
+.animal{
+   display: flex;
+align-items: center;margin-left: 60px;
+      font-size: 30px;width:100%;padding: 50px;gap:200px;}
+.fox{border-radius: 50%;
+   background-color: rgb(220, 240, 238);
+   font-size: 40px; margin-left: 20px;padding: 30px;
+}
+.dog{border-radius: 50%;
+   background-color: rgb(220, 240, 238);
+   font-size: 40px; margin-left: 150px;position: relative;right:50px;padding: 30px;
+}
+
+.cow{border-radius: 50%;
+   background-color: rgb(220, 240, 238);
+   font-size: 40px; position: relative;left: 120px;padding: 30px;
+}
+
+.bear{
+   border-radius: 50%;
+   background-color: rgb(220, 240, 238);
+   font-size: 40px; margin-left: 230px;padding: 30px;
+}
+
+.bird h1{text-align: center;padding-top:20px;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;color: rgb(12, 74, 12);
+}
+.sapiens{
+   padding: 30px; 
+}
+.needy{
+      padding-bottom: 100px;padding-top: 100px;}
+.fruits{
+   display: flex;font-size: x-small;
+   gap:200px;margin-left: 150px;position: absolute;top:920px;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;color: rgba(12, 74, 12) ;
+}
+
+.d_dlex{
+   display: flex;
+   justify-content: space-around;
+   align-items: center;margin-top: 50px;
+}
+.d_dlex p{
+   font-size: x-large;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;margin-top: 50px;margin-left: 20px;
+}
+.logo_name{
+   font-size: 60px;
+   border-radius: 50%;
+   background-color: rgb(220, 240, 238);
+   padding: 10%;margin-top: 50px;
+}
+.flowers{
+   display: flex;
+   justify-content: space-around;
+   align-items: center;
+}
+.flowers p{font-size: x-large;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;margin-top: 50px;margin-left: 20px;
+}
+.nope_a{
+   font-size: 60px;
+   border-radius: 50%;
+   background-color: rgb(220, 240, 238);
+   padding: 5%;margin-top: 30px;
+}
+.handy{
+   padding: 30px;
+}
+.log{
+   font-size:xx-large;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;text-align: center;margin-top: 50px;color: rgb(12, 74, 12);
+}
+
+
+.mango{
+   position: relative;left:0px;top: 50px;
+}
+.apple{
+   margin-left: 30px;
+}
+.pineapple{
+   position: relative;left:250px;
+}
+.tea p{
+   margin-left:1300px;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+}
+.grapes{
+   position: relative;left:180px;
+}
+.things{border-radius: 10px;
+   position:static;font-size: xx-large;display: grid;grid-template-columns: 1fr 1fr;
+top:1000px;color: rgb(12, 74, 12);font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+padding-left: 60px;background-color: rgb(247, 243, 238);
+}
+.pen img{
+   width:100%;
+   height:350px;
+   margin-left: 80px;border-radius: 10px;
+}
+*{
+   margin:0;
+   padding:0;
+}
+.bond{
+     padding-bottom: 50px;background-color: antiquewhite;padding-top: 50px;
+}
+
+
+
+.girl{color: rgb(12, 74, 12); 
+position: relative;margin: 20px;text-align: center;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.girl h1{
+   position: relative;bottom: 70px;}
+
+
+
+.place{
+   display: flex;
+   width:100% ;
+   padding: 10px;
+   font-size: 10px;
+   align-items: center;
+   justify-content: space-around;margin: 10px 0 25px 0;
+   gap:30px;position:relative;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   color: rgba(12, 74, 12) ; 
+   
+}
+.beach{
+   position: relative;right: 20px;
+}
+.zoo{
+  position: relative;left:40px;}
+.museum{
+  position: relative;left: 20px;
+}
+.parents{position: relative;width: 100%;
+   min-height: 230px;background-color: antiquewhite;
+   padding: 20px;box-sizing: border-box;
+}
+.things button{ padding-right:30px;margin-top: 15px;
+   padding-left:30px;padding-top:10px;
+   padding-bottom:10px;font-size: medium;
+   background-color: rgb(12, 74, 12);color: antiquewhite;
+   border-radius:10px;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+.X{
+   width:50%;border-radius: 15px;
+   padding: 30px;background-color:antiquewhite;
+   box-sizing: border-box;}
+.mom{
+   position:absolute;top:60px;
+   ;left:16%;width:35%;padding: 10px;
+   font-size: 14px;
+   
+}
+.mom h1{
+   font-size: 20px;
+   margin:10px;
+}
+.parents{border-radius: 10px;
+   position:relative;
+   width: 100%;
+   height: 190px;
+   background-color: antiquewhite;
+   padding:20px;
+   box-sizing: border-box;
+}
+.mom h2{
+   margin-bottom: 18px;
+   font-size: 22px;
+}
+.mom h4{
+   margin: 5px;
+}
+.mom h5{
+   margin: 5px;
+   color:orange;
+}
+.mom p{
+   margin: 5px;
+}
+   .dad{
+      position: absolute;top:80px;
+      left:6%;
+   }
+   .dad img{
+      width:65px;
+      height: 65px;
+      border-radius: 50%;
+      object-fit: cover;
+   }
+
+.X{position: absolute;box-shadow: none;
+   top:40px;
+   left:55%;
+   width:38%;
+   height: 250px;
+   padding: 25px;background-color: antiquewhite;
+   border-radius: 10px;box-sizing: border-box;font-size: 16px;
+}
+.X h2{
+   font-size: 20px;
+   margin-bottom: 12px;
+}
+.X select{
+   width: 100%;
+   padding: 8px;
+   margin-bottom: 8px;
+   border:1px solid wheat;
+   background-color: antiquewhite;
+}
+.footer{
+   position: relative;
+   width:100%;
+   height: 150px;
+   background-color:rgb(12, 74, 12);
+   color:white;border-radius: 10px;
+   padding: 20px;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   box-sizing: border-box;margin-top: 0;display: grid;grid-template-columns: 1fr 1fr 1fr;
+}
+.footer h3{
+   margin-left: 20px;color:white;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;font-size: xx-large;
+}
+.bitter {
+   position: absolute;top:20px;left:1250px;font-size:xx-large;
+}
+body{
+   background-color:white;
+}
